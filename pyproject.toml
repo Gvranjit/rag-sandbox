@@ -1,0 +1,23 @@
+[project]
+name = "rag-sandbox"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Gaurav Ranjit", email = "gvranjit@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "ipython>=9.19.1",
+    "langchain-text-splitters>=1.2.0",
+    "openai>=3.59.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+rag-sandbox = "rag_sandbox:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
