@@ -7,6 +7,9 @@ client = OpenAI(
     base_url="http://localhost:11434/v1",
 )
 
+
+
+
 response = client.responses.create(
     model="prutser/gemma-4-26B-A4B-it-ara-abliterated:Q4_K_S",
     extra_body={"think": False},
